@@ -1,47 +1,21 @@
-# Hi, I'm Priyanshu Mishra 👋
+# Priyanshu Mishra
 
-🎯 Data Scientist at CARS24  
-🎓 Master's in Statistics — University of Delhi  
-📍 India  
+**Data Scientist at CARS24** · India  
+Master's in Statistics, University of Delhi
 
-I work on machine learning models, fintech analytics, and large-scale data systems.  
-My work focuses on risk modeling, payment behavior prediction, and feature engineering from complex datasets.
+I work on machine learning and fintech analytics. I use large datasets to study payment behavior, model credit risk, and evaluate pricing experiments.
 
----
+## Selected projects
 
-## 🚀 Skills
+| Project | What I worked on |
+| --- | --- |
+| Loan delinquency prediction | Built models using credit bureau and transaction data to predict repayment behavior. |
+| Digital repayment adoption | Developed a framework to identify customers likely to use digital repayment channels. |
+| SMS intelligence | Extracted financial signals and behavioral patterns from large volumes of SMS data. |
+| Challan pricing | Used payment probability scores and A/B tests to evaluate how pricing affects conversion and revenue. |
 
-- Python
-- SQL
-- Machine Learning
-- XGBoost
-- CatBoost
-- Classical ML
-- Time Series Modeling
-- Feature Engineering
-- Snowflake
-- Excel
+## Skills and tools
 
----
-
-## 📊 Projects
-
-### Loan Delinquency Prediction
-Built ML models to predict customer repayment behavior using bureau and transaction data.
-
-### Digital Savviness Model
-Designed a framework to identify customers likely to adopt digital repayment channels.
-
-### SMS Intelligence Engine
-Processed billions of SMS messages to extract financial signals and behavioral patterns.
-
-### Challan Pricing Model
-Developed a machine learning–based pricing engine to recommend optimal challan payment amounts using customer behavior, payment probability scores, and pricing experiments (A/B testing) to maximize conversion and revenue.
-
----
-
-## 🛠 Tools & Technologies
-
-Python | Pandas | Scikit-learn | XGBoost | CatBoost | Snowflake | SQL | Git | ML 
-
----
+- **Programming and data** · Python, SQL, pandas, Snowflake, Excel
+- **Machine learning** · scikit-learn, XGBoost, CatBoost, feature engineering, time series modeling
+- **Experimentation and development** · A/B testing, Git
